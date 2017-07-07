@@ -1,0 +1,1 @@
+![MVC Horse Logo](http://mvchorse.com/images/logo-mvchorse-web.png)  
